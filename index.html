@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Amol Creation — original hand-painted work inspired by nature, Mumbai and memorable places.">
+    <meta name="theme-color" content="#f5f1e8">
+    <title>Amol Creation | Original Art Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Amol Creation home">Amol <span>Creation</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="#gallery">Gallery</a>
+        <a href="#artist">Artist</a>
+        <a href="#information">Information</a>
+        <a class="button button-dark button-small" href="#contact">Enquire</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="route route-home" data-route="home">
+        <div class="hero">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span></span>Original art · Amol Creation</p>
+            <h1>Places, held <em>in paint.</em></h1>
+            <p class="lede">A considered gallery for hand-painted work shaped by nature, Mumbai’s changing light, architecture and the people who inhabit it.</p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#gallery">Explore the gallery <b>↗</b></a>
+              <a class="button button-ghost" href="#artist">Meet the artist</a>
+            </div>
+            <p class="notice">Gallery preview: artwork images are illustrative placeholders, not live inventory. Artist-supplied originals, final codes and prices are needed before listing.</p>
+          </div>
+          <figure class="hero-art reveal">
+            <img src="assets/gateway.jpg" alt="Painterly view of the Gateway of India and small boats at sunset">
+            <figcaption>Visual preview · Mumbai</figcaption>
+          </figure>
+        </div>
+
+        <section class="collection section-block">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow"><span></span>The collection</p>
+              <h2>A world seen <em>one canvas at a time.</em></h2>
+            </div>
+            <a class="text-link" href="#gallery">View all previews <b>→</b></a>
+          </div>
+          <div class="art-grid home-grid">
+            <a class="art-card tall" href="#art-gateway-at-golden-hour">
+              <img src="assets/gateway.jpg" alt="Gateway at Golden Hour artwork preview">
+              <span class="art-card-meta"><small>Mumbai · Original preview</small><strong>Gateway at Golden Hour</strong></span>
+            </a>
+            <a class="art-card" href="#art-still-water-morning">
+              <img src="assets/himalayan-valley.jpg" alt="Still Water, Morning artwork preview">
+              <span class="art-card-meta"><small>Nature · Original preview</small><strong>Still Water, Morning</strong></span>
+            </a>
+            <a class="art-card" href="#art-stone-and-lamp-light">
+              <img src="assets/temple-courtyard.jpg" alt="Stone and Lamp Light artwork preview">
+              <span class="art-card-meta"><small>Architecture · Original preview</small><strong>Stone &amp; Lamp Light</strong></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="originals section-block panel-grid">
+          <div><p class="eyebrow"><span></span>A note on originals</p><h2>Made to be lived with. <em>Never reproduced.</em></h2></div>
+          <div class="prose"><p>Amol Creation is dedicated to original paintings. Every eventual listing will represent a single artwork—not a print, copy or edition. Artwork details, unique catalogue codes, availability and price will be confirmed directly for each work.</p><a class="text-link" href="#information">How ordering works <b>→</b></a></div>
+        </section>
+
+        <section class="enquiry-banner section-block"><p class="eyebrow">Have a painting in mind?</p><h2>Start with a personal enquiry.</h2><a class="button button-light" href="#contact">Order &amp; contact <b>↗</b></a></section>
+      </section>
+
+      <section class="route" data-route="gallery">
+        <div class="page-intro"><p class="eyebrow"><span></span>Amol Creation · Gallery</p><h1>The art of <em>looking closer.</em></h1><p class="lede">Browse a set of illustrative previews across landscapes, Mumbai, architecture and portraiture. The images and references below are not actual inventory; original artwork and final details will be added by the artist.</p></div>
+        <div class="filters" aria-label="Filter artwork previews">
+          <button class="filter is-active" type="button" data-filter="all">All works</button><button class="filter" type="button" data-filter="nature">Nature</button><button class="filter" type="button" data-filter="mumbai">Mumbai</button><button class="filter" type="button" data-filter="architecture">Architecture</button><button class="filter" type="button" data-filter="portraits">Portraits</button>
+        </div>
+        <div class="art-grid gallery-grid" id="gallery-grid"></div>
+        <p class="page-note">These generated visuals are placeholders for the gallery layout. Please replace them with the artist’s real paintings before accepting orders. No live prices or availability are represented.</p>
+      </section>
+
+      <section class="route" data-route="artist">
+        <div class="artist-story"><figure><img src="assets/quiet-presence.jpg" alt="Illustrative portrait painting preview"><figcaption>Illustrative preview</figcaption></figure><div><p class="eyebrow"><span></span>About Amol Creation</p><h1>A practice shaped <em>by place.</em></h1><p class="lede">Amol Creation is a home for original hand-painted work inspired by the natural world, Mumbai’s waterfront and streets, temples, architecture and places held in memory.</p><p>The gallery is designed to present each painting as a singular work—with its own image, story, catalogue reference and price. Portraiture sits alongside landscape and place-based work as another way of noticing the world.</p><blockquote>“A painting begins with attention.”</blockquote><p class="fine-print">Artist biography, studio details and authentic work images have not been invented here. This preview is ready to be updated with information and paintings supplied by the artist.</p></div></div>
+        <section class="focus section-block"><p class="eyebrow"><span></span>A collection in focus</p><div class="focus-grid"><div><h2>Nature</h2><p>Land, water and changing skies—held in a painter’s quiet study.</p></div><div><h2>Mumbai &amp; place</h2><p>City landmarks, harbour life and architecture rooted in a sense of place.</p></div><div><h2>Portraits</h2><p>Human presence and character as an intimate counterpoint to landscape.</p></div></div></section>
+        <section class="enquiry-banner section-block"><p class="eyebrow">Explore the work</p><h2>Find a painting that stays with you.</h2><a class="button button-light" href="#gallery">Browse gallery <b>↗</b></a></section>
+      </section>
+
+      <section class="route" data-route="information">
+        <div class="page-intro narrow"><p class="eyebrow"><span></span>The details</p><h1>A clear, personal way <em>to collect art.</em></h1><p class="lede">Every painting offered by Amol Creation is intended to be an original hand-painted work. Confirm all artwork and order details directly with the artist before making a commitment.</p></div>
+        <div class="information-list"><article><h2>Original works only</h2><p>The collection is for singular original paintings—not prints, copies or reproductions. The preview images currently shown are illustrative placeholders and do not represent available inventory.</p><p>Authentic artwork images, final title, dimensions, medium and artist-assigned catalogue code must be confirmed for each piece.</p></article><article><h2>Price &amp; availability</h2><p>No prices or stock status are published in this preview. Request the current price and availability directly from the artist; both should be confirmed in writing before an order is final.</p></article><article><h2>Delivery &amp; care</h2><p>Delivery locations, packing, timing, shipping cost and artwork-care guidance have not been supplied yet. Please ask the artist for the applicable arrangements for the specific painting and destination.</p></article><article><h2>Payment &amp; returns</h2><p>This site does not collect payment details or process online payments. Confirm accepted payment methods, any advance payment, cancellation terms and return policy directly with the artist before proceeding.</p></article></div>
+        <section class="enquiry-banner section-block"><p class="eyebrow">Ready to ask?</p><h2>Send an artwork enquiry.</h2><a class="button button-light" href="#contact">Order &amp; contact <b>↗</b></a></section>
+      </section>
+
+      <section class="route" data-route="contact">
+        <div class="page-intro narrow"><p class="eyebrow"><span></span>Order &amp; contact</p><h1>Begin with a <em>conversation.</em></h1><p class="lede">For an original painting, use the order form to prepare a WhatsApp message with your contact and delivery details. The artist can confirm the work, availability and price before anything is agreed.</p></div>
+        <ol class="steps"><li><span>01 · Choose</span>Open a painting from the gallery to include its preview reference. On this preview site, the references are placeholders and the images are illustrative.</li><li><span>02 · Share details</span>Enter your name, phone number and delivery address. The WhatsApp button prepares the message on your device; review and send it yourself.</li><li><span>03 · Confirm</span>The artist confirms the authentic painting, final unique code, price, delivery arrangements and availability directly with you.</li></ol>
+        <div class="contact-layout"><div><p class="eyebrow"><span></span>A personal enquiry</p><h2>Request this original</h2><p>Share your details and continue to WhatsApp with this artwork reference and your delivery information. The final price and availability will be confirmed by the artist.</p></div><form id="enquiry-form"><label for="customer-name">Your name <b>*</b></label><input id="customer-name" name="name" autocomplete="name" required><label for="customer-phone">Phone number <b>*</b></label><input id="customer-phone" name="phone" autocomplete="tel" inputmode="tel" required><label for="customer-address">Delivery address <b>*</b></label><textarea id="customer-address" name="address" rows="4" autocomplete="street-address" required></textarea><button class="button button-dark" type="submit">Continue to WhatsApp <b>↗</b></button><p class="form-note">The button opens a prefilled message for you to review and send. No online payment is taken.</p></form></div>
+      </section>
+
+      <section class="route" data-route="artwork">
+        <a class="back-link" href="#gallery">← Back to gallery</a>
+        <div id="artwork-detail" class="artwork-detail"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div><a class="brand" href="#home">Amol <span>Creation</span></a><p>Original art, considered slowly. A gallery framework for paintings inspired by nature, Mumbai and memorable places.</p></div><div><p class="footer-title">Explore</p><a href="#gallery">Gallery</a><a href="#artist">About the artist</a><a href="#contact">Order &amp; contact</a></div><div><p class="footer-title">Studio</p><a href="#information">Ordering &amp; policies</a></div><p class="copyright">Prices and availability are confirmed directly for each original. © <span id="year"></span> Amol Creation. All rights reserved. Original paintings only · no prints or reproductions</p></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
